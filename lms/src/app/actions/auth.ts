@@ -364,7 +364,19 @@ export async function signup(formData: FormData) {
   }
 
   revalidatePath("/", "layout");
-  
+
+  // Retour de paiement avec un compte tout juste créé : on connecte le client
+  // directement. Le renvoyer vers /login pour retaper son mot de passe faisait
+  // échouer des connexions (faute de frappe, autofill) et le bloquait juste
+  // après avoir payé, avec "Mot de passe oublié" pour seule issue.
+  if (sessionId && authUser && !paidAccountAlreadyExisted) {
+    const { error: autoLoginError } = await supabase.auth.signInWithPassword({ email, password });
+    if (!autoLoginError) {
+      redirect(next);
+    }
+    console.error("signup: connexion automatique post-paiement échouée:", autoLoginError.message);
+  }
+
   // Message personnalisé si c'est un retour de paiement
   const message = paidAccountAlreadyExisted
     ? "Votre paiement est bien rattaché. Un compte existe déjà avec cet email : connectez-vous, ou réinitialisez votre mot de passe."

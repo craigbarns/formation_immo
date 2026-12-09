@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     "Accédez aux 7 modules du parcours immobilier : juridique, transaction, financement, marketing, terrain, déontologie et TRACFIN.",
 };
 import { BookOpen, Clock, Layers, Sparkles, Target, Brain, Award, Trophy, type LucideIcon } from "lucide-react";
-import { FORMATION_MODULES, formatDuration } from "@/data/course";
+import { COURSE, FORMATION_MODULES, STANDALONE_MODULE_SLUGS, formatDuration } from "@/data/course";
 import { PACK_DISPLAY_DURATION } from "@/data/catalog";
 import { getAccessSummary } from "@/lib/access";
 import { getAvatarForModule } from "@/data/module-avatars";
@@ -55,6 +55,12 @@ export default async function FormationHomePage() {
   const { accessibleModuleSlugs } = access;
   const canAccess = (slug: string) => accessibleModuleSlugs.includes(slug);
   const firstModuleSlug = accessibleModuleSlugs[0];
+  // Formations autonomes (Murs & fonds, Rénovation énergétique, IA…) : hors
+  // parcours, donc absentes de la liste "Votre parcours". Sans cette section,
+  // un client qui en achète une n'a aucun moyen de la retrouver.
+  const ownedStandaloneModules = COURSE.filter(
+    (mod) => STANDALONE_MODULE_SLUGS.has(mod.slug) && canAccess(mod.slug)
+  );
 
   // Stats du parcours (FORMATION_MODULES = tous les modules, TRACFIN inclus).
   const totalLessons = FORMATION_MODULES.reduce((acc, m) => acc + m.lessons.length, 0);
@@ -122,6 +128,54 @@ export default async function FormationHomePage() {
           </div>
         </div>
       </section>
+
+      {ownedStandaloneModules.length > 0 && (
+        <section id="formations-complementaires" className="scroll-mt-24" aria-labelledby="formations-complementaires-titre">
+          <h2
+            id="formations-complementaires-titre"
+            className="flex items-center gap-3 text-2xl font-black uppercase tracking-wider text-slate-900 dark:text-white"
+          >
+            <Sparkles className="h-6 w-6 text-brand-gold" />
+            Vos formations complémentaires
+          </h2>
+          <p className="mt-3 text-base font-medium text-slate-500 dark:text-white/50">
+            Formations achetées à l&apos;unité, en plus du parcours.
+          </p>
+          <div className="mt-6 grid gap-4 md:grid-cols-2">
+            {ownedStandaloneModules.map((mod) => (
+              <div
+                key={mod.slug}
+                className="flex flex-col justify-between gap-5 rounded-[1.5rem] border border-brand-gold/20 bg-[#070d18] p-6 shadow-xl"
+              >
+                <div className="space-y-3">
+                  <div className="flex flex-wrap items-center gap-3">
+                    <h3 className="text-lg font-black uppercase tracking-tight text-white">{mod.title}</h3>
+                    <span className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-2xs font-bold text-white/60">
+                      {formatDuration(mod.lessons.reduce((a, l) => a + l.duration, 0))} · {mod.lessons.length} leçons
+                    </span>
+                  </div>
+                  <p className="text-sm leading-relaxed text-white/60">{mod.summary}</p>
+                  <ModuleRowProgress moduleSlug={mod.slug} />
+                </div>
+                <div className="flex flex-wrap gap-3">
+                  <Link
+                    href={`/formation/${mod.slug}`}
+                    className="rounded-xl bg-brand-gold px-6 py-2.5 text-xs font-black uppercase tracking-wider text-brand-navy shadow-lg transition hover:bg-white"
+                  >
+                    Ouvrir la formation →
+                  </Link>
+                  <Link
+                    href={`/formation/examen/${mod.slug}`}
+                    className="rounded-xl border border-brand-gold/30 bg-brand-gold/10 px-5 py-2.5 text-xs font-black uppercase tracking-wider text-brand-gold transition hover:bg-brand-gold/20"
+                  >
+                    Examen
+                  </Link>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Daily Goal & Learning Path */}
       <ScrollReveal>
