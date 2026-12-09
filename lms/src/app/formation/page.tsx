@@ -283,7 +283,10 @@ export default async function FormationHomePage() {
           Maîtrisez chaque étape du métier — progressez leçon par leçon vers l&apos;excellence.
         </p>
         <StaggerContainer className="mt-10 space-y-8">
-          {FORMATION_MODULES.map((mod, i) => {
+          {/* Formations autonomes possédées ajoutées en fin de liste : c'est ici
+              que les clients cherchent leurs modules, pas seulement dans la
+              section "Vos formations complémentaires" plus haut. */}
+          {[...FORMATION_MODULES, ...ownedStandaloneModules].map((mod, i) => {
             const avatar = getAvatarForModule(mod.slug);
             const showcase = getModuleShowcase(mod.slug);
             const accent = avatar?.accentColor ?? "#d4af37";
