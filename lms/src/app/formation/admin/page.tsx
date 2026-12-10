@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { COURSE, FORMATION_MODULES, lessonId } from "@/data/course";
-import { completedParcoursCount, parcoursProgressPct } from "@/lib/admin-progress";
+import { learnerScopeModules, parcoursProgressPct, purchaseLabel, scopeProgress } from "@/lib/admin-progress";
 import { 
   Users,
   BookOpen,
@@ -46,6 +46,8 @@ interface LearnerStats {
   exams_taken: number;
   exam_scores: Record<string, { score: number, total: number, date: string }>;
   completed_keys: Set<string>;
+  has_pack: boolean;
+  purchased_modules: string[];
   attendance_seconds: number;
   attendance_verified_seconds: number;
   attendance_historical_seconds: number;
@@ -70,6 +72,14 @@ export default function AdminPage() {
   // Progression = parcours principal, hors formations autonomes (add-ons 59€).
   const totalLessons = FORMATION_MODULES.reduce((a, m) => a + m.lessons.length, 0);
   const totalModules = FORMATION_MODULES.length;
+  // Progression d'un apprenant sur CE QU'IL A ACHETÉ (pack 42h et/ou modules
+  // à l'unité), pas seulement sur le parcours 42h.
+  const scopeOf = (learner: LearnerStats) =>
+    learnerScopeModules({ hasPack: learner.has_pack, modules: learner.purchased_modules });
+  const progressOf = (learner: LearnerStats) => scopeProgress(learner.completed_keys, scopeOf(learner));
+  const purchaseOf = (learner: LearnerStats) =>
+    purchaseLabel({ hasPack: learner.has_pack, modules: learner.purchased_modules });
+
   const totalAttendanceSeconds = learners.reduce(
     (total, learner) => total + learner.attendance_seconds,
     0,
@@ -260,6 +270,7 @@ export default function AdminPage() {
                         <div>
                           <p className="font-black text-white uppercase tracking-tight">{learner.full_name}</p>
                           {learner.email && <p className="mt-0.5 text-[10px] font-medium text-white/50">{learner.email}</p>}
+                          <p className="mt-1 text-[10px] font-bold text-brand-gold/90">🛒 {purchaseOf(learner)}</p>
                           <div className="mt-1 flex items-center gap-3 text-[10px] font-black uppercase tracking-widest text-white/75">
                             <span className="flex items-center gap-1"><Zap size={10} className="text-brand-gold" /> {learner.xp} XP</span>
                             <span className="flex items-center gap-1"><Clock size={10} /> {formatAdminDate(learner.last_activity)}</span>
@@ -275,11 +286,11 @@ export default function AdminPage() {
                              <div className="h-1.5 w-24 rounded-full bg-white/5 ring-1 ring-white/10 overflow-hidden">
                                 <div 
                                     className="h-full bg-brand-gold" 
-                                    style={{ width: `${parcoursProgressPct(learner.completed_keys)}%` }}
+                                    style={{ width: `${progressOf(learner).pct}%` }}
                                 />
                              </div>
                              <span className="text-xs font-black text-white/60 tabular-nums">
-                                {parcoursProgressPct(learner.completed_keys)}%
+                                {progressOf(learner).pct}%
                              </span>
                           </div>
                         </div>
@@ -409,7 +420,8 @@ export default function AdminPage() {
                     <div className="mt-6 flex flex-wrap justify-center md:justify-start gap-4">
                        <Badge icon={<Zap size={10} />} label={`${selectedLearner.xp} XP`} color="purple" />
                        <Badge icon={<Calendar size={10} />} label={`Actif le ${formatAdminDate(selectedLearner.last_activity)}`} color="blue" />
-                       <Badge icon={<Target size={10} />} label={`${completedParcoursCount(selectedLearner.completed_keys)}/${totalLessons} Leçons`} color="gold" />
+                       <Badge icon={<Target size={10} />} label={`${progressOf(selectedLearner).done}/${progressOf(selectedLearner).total} Leçons`} color="gold" />
+                       <Badge icon={<BookOpen size={10} />} label={`Achat : ${purchaseOf(selectedLearner)}`} color="gold" />
                        <Badge icon={<Clock size={10} />} label={`${formatAttendanceDuration(selectedLearner.attendance_seconds)} actives`} color="blue" />
                     </div>
                   </div>
@@ -420,9 +432,9 @@ export default function AdminPage() {
                         learnerEmail: selectedLearner.email,
                         learnerId: selectedLearner.id,
                         sessions: attendanceLogs,
-                        pedagogicalProgressPct: parcoursProgressPct(selectedLearner.completed_keys),
-                        completedLessons: completedParcoursCount(selectedLearner.completed_keys),
-                        totalLessons,
+                        pedagogicalProgressPct: progressOf(selectedLearner).pct,
+                        completedLessons: progressOf(selectedLearner).done,
+                        totalLessons: progressOf(selectedLearner).total,
                         examsTaken: selectedLearner.exams_taken,
                       })}
                       className="inline-flex items-center gap-2 rounded-xl bg-brand-gold px-6 py-4 text-xs font-black uppercase tracking-widest text-brand-navy transition hover:bg-white shadow-xl shadow-brand-gold/10"
@@ -444,7 +456,7 @@ export default function AdminPage() {
                             <BarChart3 size={14} /> État des modules
                         </h3>
                         <div className="grid gap-4 sm:grid-cols-2">
-                            {FORMATION_MODULES.map((mod) => {
+                            {scopeOf(selectedLearner).map((mod) => {
                                 const doneInMod = mod.lessons.filter(l => selectedLearner.completed_keys.has(lessonId(mod.slug, l.slug))).length;
                                 const pct = Math.round((doneInMod / mod.lessons.length) * 100);
                                 return (
@@ -537,11 +549,11 @@ export default function AdminPage() {
                      <div className="rounded-[2.5rem] border border-white/10 bg-[#030712] p-8 text-center shadow-2xl">
                         <h3 className="text-[10px] font-black uppercase tracking-[0.3em] text-white/75 mb-8">Maîtrise Globale</h3>
                         <CircularProgress
-                           value={completedParcoursCount(selectedLearner.completed_keys)}
-                           max={totalLessons}
+                           value={progressOf(selectedLearner).done}
+                           max={progressOf(selectedLearner).total}
                            size={180}
                            color="var(--brand-gold)"
-                           label={`${parcoursProgressPct(selectedLearner.completed_keys)}%`}
+                           label={`${progressOf(selectedLearner).pct}%`}
                            sublabel="CURRICULUM"
                         />
                      </div>
@@ -570,7 +582,9 @@ export default function AdminPage() {
                         <Trophy className="mx-auto h-8 w-8 text-brand-gold mb-4" />
                         <h3 className="text-sm font-black text-white uppercase tracking-widest mb-2">Certification</h3>
                         <p className="text-xs text-white/50 leading-relaxed font-medium italic">
-                            {parcoursProgressPct(selectedLearner.completed_keys) >= 80 && Object.values(selectedLearner.exam_scores).filter(e => e.score / e.total >= 0.7).length >= 3
+                            {!selectedLearner.has_pack
+                                ? "Achat à l'unité : une attestation de suivi est délivrée pour chaque module terminé."
+                                : parcoursProgressPct(selectedLearner.completed_keys) >= 80 && Object.values(selectedLearner.exam_scores).filter(e => e.score / e.total >= 0.7).length >= 3
                                 ? "L'apprenant remplit les critères de génération du certificat."
                                 : "Critères ALUR non encore atteints (80% progression + 3 examens réussis)."}
                         </p>

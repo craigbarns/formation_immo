@@ -43,3 +43,44 @@ describe("progression admin scoppée au parcours (hors add-ons autonomes)", () =
     expect(parcoursProgressPct([])).toBe(0);
   });
 });
+
+describe("progression admin selon l'achat", () => {
+  it("achat de 3 modules à l'unité : périmètre = ces 3 modules, add-on compris", async () => {
+    const { learnerScopeModules, scopeProgress, purchaseLabel } = await import("./admin-progress");
+    const purchase = { hasPack: false, modules: ["financement", "terrain", "murs-fonds-commerce"] };
+    const scope = learnerScopeModules(purchase);
+
+    expect(scope.map((m) => m.slug).sort()).toEqual(["financement", "murs-fonds-commerce", "terrain"]);
+
+    const murs = scope.find((m) => m.slug === "murs-fonds-commerce")!;
+    const done = new Set(murs.lessons.map((l) => lessonId(murs.slug, l.slug)));
+    const progress = scopeProgress(done, scope);
+    const total = scope.reduce((a, m) => a + m.lessons.length, 0);
+
+    expect(progress).toEqual({ done: murs.lessons.length, total, pct: Math.round((murs.lessons.length / total) * 100) });
+    expect(purchaseLabel(purchase)).toContain("Murs & fonds");
+  });
+
+  it("pack seul : périmètre = parcours 42h, add-ons exclus", async () => {
+    const { learnerScopeModules, purchaseLabel } = await import("./admin-progress");
+    const scope = learnerScopeModules({ hasPack: true, modules: [] });
+
+    expect(scope.some((m) => STANDALONE_MODULE_SLUGS.has(m.slug))).toBe(false);
+    expect(scope.reduce((a, m) => a + m.lessons.length, 0)).toBe(getTotalLessonCount());
+    expect(purchaseLabel({ hasPack: true, modules: [] })).toBe("Pack 42h");
+  });
+
+  it("pack + formation autonome : l'add-on entre dans le périmètre et le libellé", async () => {
+    const { learnerScopeModules, purchaseLabel } = await import("./admin-progress");
+    const purchase = { hasPack: true, modules: ["renovation-energetique"] };
+
+    expect(learnerScopeModules(purchase).some((m) => m.slug === "renovation-energetique")).toBe(true);
+    expect(purchaseLabel(purchase)).toMatch(/^Pack 42h \+ /);
+  });
+
+  it("aucun achat connu : retombe sur le parcours 42h", async () => {
+    const { learnerScopeModules, purchaseLabel } = await import("./admin-progress");
+    expect(learnerScopeModules({ hasPack: false, modules: [] }).length).toBeGreaterThan(0);
+    expect(purchaseLabel({ hasPack: false, modules: [] })).toBe("Aucun achat enregistré");
+  });
+});

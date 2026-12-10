@@ -41,6 +41,12 @@ interface AttendanceTotalRow {
   evidence_events: number | null;
 }
 
+interface SubscriptionRow {
+  user_id: string | null;
+  email: string | null;
+  module_slug: string | null;
+}
+
 interface AttendanceIdentityRow {
   user_id: string;
   email: string | null;
@@ -58,6 +64,10 @@ export interface LearnerStatsPayload {
   exams_taken: number;
   exam_scores: ExamScores;
   completed_keys: string[];
+  /** Pack 42h acheté (accès à tout le parcours). */
+  has_pack: boolean;
+  /** Modules achetés à l'unité (slugs). */
+  purchased_modules: string[];
   attendance_seconds: number;
   attendance_verified_seconds: number;
   attendance_historical_seconds: number;
@@ -135,6 +145,7 @@ export async function listLearners(): Promise<{ learners?: LearnerStatsPayload[]
       { data: progress, error: progressError },
       { data: attendanceTotals, error: attendanceError },
       { data: attendanceIdentities, error: identitiesError },
+      { data: subscriptions, error: subscriptionsError },
     ] =
       await Promise.all([
         admin
@@ -150,12 +161,19 @@ export async function listLearners(): Promise<{ learners?: LearnerStatsPayload[]
           .from("attendance_identities")
           .select("user_id, email")
           .in("user_id", userIds),
+        // Achats actifs (pack = module_slug NULL, sinon module à l'unité).
+        admin
+          .from("user_subscriptions")
+          .select("user_id, email, module_slug")
+          .eq("formation_id", "immobilier")
+          .eq("status", "active"),
       ]);
 
     if (gamificationError) return { error: gamificationError.message };
     if (progressError) return { error: progressError.message };
     if (attendanceError) return { error: attendanceError.message };
     if (identitiesError) return { error: identitiesError.message };
+    if (subscriptionsError) return { error: subscriptionsError.message };
 
     const gamificationByUser = new Map<string, GamificationRow>();
     ((gamification || []) as GamificationRow[]).forEach((row) => {
@@ -179,16 +197,41 @@ export async function listLearners(): Promise<{ learners?: LearnerStatsPayload[]
       if (row.email) emailByUser.set(row.user_id, row.email);
     });
 
+    // Achats rattachés par user_id, ou par email pour les lignes pas encore
+    // liées au compte (achat avant création du compte).
+    const subscriptionRows = (subscriptions || []) as SubscriptionRow[];
+    const subscriptionEmailByUser = new Map<string, string>();
+    subscriptionRows.forEach((row) => {
+      if (row.user_id && row.email && !subscriptionEmailByUser.has(row.user_id)) {
+        subscriptionEmailByUser.set(row.user_id, row.email.toLowerCase());
+      }
+    });
+    const purchaseFor = (userId: string, email: string) => {
+      let hasPack = false;
+      const modules = new Set<string>();
+      for (const row of subscriptionRows) {
+        const mine = row.user_id === userId || (!!email && row.email?.toLowerCase() === email);
+        if (!mine) continue;
+        if (row.module_slug === null) hasPack = true;
+        else modules.add(row.module_slug);
+      }
+      return { has_pack: hasPack, purchased_modules: [...modules] };
+    };
+
     return {
       learners: profileRows.map((profile) => {
         const state = gamificationByUser.get(profile.id);
         const completedKeys = completedKeysByUser.get(profile.id) || [];
         const attendance = attendanceByUser.get(profile.id);
+        const learnerEmail = (
+          emailByUser.get(profile.id) || subscriptionEmailByUser.get(profile.id) || ""
+        ).toLowerCase();
 
         return {
           id: profile.id,
           full_name: profile.full_name || "Apprenant anonyme",
-          email: emailByUser.get(profile.id) || "",
+          email: learnerEmail,
+          ...purchaseFor(profile.id, learnerEmail),
           xp: state?.xp || 0,
           streak: state?.streak || 0,
           last_activity:
