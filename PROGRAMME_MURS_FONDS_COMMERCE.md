@@ -95,7 +95,8 @@
 **Contenu :**
 - Les éléments du fonds : clientèle, nom commercial, enseigne, droit au bail, matériel, marchandises, contrats
 - La cession du droit au bail avec le fonds : protection du cédant (art. L.145-16), clauses d'agrément et d'intervention du bailleur, garantie solidaire du cédant (art. L.145-16-1 et L.145-16-2)
-- Les mentions et vérifications de l'acte de cession (art. L.141-1 et suivants)
+- L'acte de cession : clauses et vérifications essentielles (mentions obligatoires supprimées par la loi n°2019-744 du 19 juillet 2019), privilège du vendeur (art. L.141-5 et suivants)
+- L'information préalable des salariés dans les entreprises de moins de 250 salariés (art. L.141-23 et suivants)
 - La publicité de la vente et l'opposition des créanciers (art. L.141-12 et suivants), le séquestre du prix
 - Le droit de préemption commercial des communes (Code de l'urbanisme, art. L.214-1) et les droits contractuels éventuellement consentis au bailleur
 - L'évaluation du fonds et la négociation du prix
@@ -191,7 +192,7 @@ L'attestation est générée automatiquement et téléchargeable en PDF depuis l
 
 ## RÉFÉRENCES RÉGLEMENTAIRES
 
-- Code de commerce, art. L.141-1 et suivants (vente du fonds de commerce)
+- Code de commerce, art. L.141-5 et suivants (vente du fonds de commerce : privilège du vendeur, publicité, opposition des créanciers, information des salariés) et art. L.142-2 (éléments du fonds)
 - Code de commerce, art. L.145-1 à L.145-60 (statut des baux commerciaux)
 - Loi n°2014-626 du 18 juin 2014 relative à l'artisanat, au commerce et aux très petites entreprises (loi Pinel)
 - Loi n°86-1290 du 23 décembre 1986, art. 57 A (bail professionnel)
