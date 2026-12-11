@@ -32,7 +32,7 @@
 
 **NARRATION :**
 
-En France, plus de deux millions de commerçants exploitent un local en bail commercial. Et pourtant… la moitié d'entre eux ignorent les droits fondamentaux qui les protègent. [PAUSE 1s] Vous pensez que votre bail de trois ans vous protège ? Détrompez-vous. [PAUSE 1s] Vous croyez que votre bailleur peut vous expulser facilement ? C'est faux. [PAUSE 2s] Aujourd'hui, nous décryptons ensemble les fondamentaux du bail commercial que tout négociateur — acheteur, vendeur, conseiller — doit absolument maîtriser.
+En France, une très grande partie des commerçants exploitent leur activité dans un local loué en bail commercial. Et pourtant… beaucoup d'entre eux méconnaissent les droits fondamentaux qui les protègent. [PAUSE 1s] Vous pensez qu'un bail commercial se signe pour trois ans ? Détrompez-vous : c'est neuf ans minimum. [PAUSE 1s] Vous croyez que votre bailleur peut vous expulser facilement ? C'est faux. [PAUSE 2s] Aujourd'hui, nous décryptons ensemble les fondamentaux du bail commercial que tout négociateur — acheteur, vendeur, conseiller — doit absolument maîtriser.
 
 [TITRE EN SUPERPOSITION: "BAIL COMMERCIAL — LES FONDAMENTAUX" avec musique d'introduction]
 
@@ -44,7 +44,7 @@ En France, plus de deux millions de commerçants exploitent un local en bail com
 
 **NARRATION :**
 
-Julien m'a appelé il y a trois mois. Il tenait un restaurant dans le quartier de la Bastille depuis huit ans. Son bailleur lui a annoncé qu'il ne renouvellerait pas son bail. [PAUSE 2s] Julien paniquait. Il avait investi soixante mille euros dans la rénovation des lieux. Il employait cinq personnes. [PAUSE 1s] Et pourtant… il ne savait même pas qu'il bénéficiait d'un droit au renouvellement protégé par la loi. [PAUSE 2s] Cette formation, c'est pour que l'histoire de Julien ne devienne pas la vôtre. [PAUSE 1s] Car le bail commercial, ce n'est pas qu'un contrat. C'est un équilibre de pouvoirs négocié depuis soixante-dix ans entre le preneur — le commerçant — et le bailleur — le propriétaire des murs.
+Julien m'a appelé il y a trois mois. Il tenait un restaurant dans le quartier de la Bastille depuis huit ans. Son bailleur lui a annoncé qu'il ne renouvellerait pas son bail. [PAUSE 2s] Julien paniquait. Il avait investi soixante mille euros dans la rénovation des lieux. Il employait cinq personnes. [PAUSE 1s] Et pourtant… il ne savait même pas qu'il bénéficiait d'un droit au renouvellement protégé par la loi. [PAUSE 2s] Cette formation, c'est pour que l'histoire de Julien ne devienne pas la vôtre. [PAUSE 1s] Car le bail commercial, ce n'est pas qu'un contrat. C'est un équilibre de pouvoirs construit depuis plus de soixante-dix ans entre le preneur — le commerçant — et le bailleur — le propriétaire des murs.
 
 ---
 
@@ -54,19 +54,19 @@ Julien m'a appelé il y a trois mois. Il tenait un restaurant dans le quartier d
 
 **NARRATION :**
 
-Commençons par le commencement. Qu'est-ce qu'un bail commercial ? [PAUSE 1s] L'article L.145-1 du Code de commerce définit le bail commercial comme un contrat par lequel un propriétaire — le bailleur — donne à un commerçant — le preneur — le droit d'occuper un local commercial moyennant le paiement d'un loyer. [PAUSE 2s] Mais attention : ce n'est pas si simple. Pour qu'un bail soit qualifié de commercial, trois conditions cumulatives doivent être remplies. [PAUSE 1s] Trois conditions. Pas une de moins.
+Commençons par le commencement. Qu'est-ce qu'un bail commercial ? [PAUSE 1s] L'article L.145-1 du Code de commerce fixe le champ du statut : il s'applique aux baux des immeubles ou locaux dans lesquels un fonds est exploité, que ce fonds appartienne à un commerçant, à un industriel ou à un artisan. [PAUSE 2s] Mais attention : ce n'est pas si simple. Pour qu'un bail relève du statut des baux commerciaux, trois conditions cumulatives sont retenues en pratique. Et notez-le : un écrit n'en fait pas partie — un bail verbal peut tout à fait relever du statut. [PAUSE 1s] Trois conditions. Pas une de moins.
 
 [TEXTE EN SURIMPRESSION: "LES 3 CONDITIONS DU BAIL COMMERCIAL" avec icône de liste]
 
 **NARRATION :**
 
-Première condition : le preneur doit exercer une activité commerciale au sens de l'article L.121-1 du Code de commerce. Cela inclut les activités de commerce, d'industrie, d'artisanat, mais aussi certaines professions libérales. [PAUSE 1s] Deuxième condition : l'activité doit être exercée dans le local loué. Le domicile commercial du preneur doit être fixé à l'adresse du local. [PAUSE 1s] Troisième condition : le preneur doit être immatriculé au Registre du Commerce et des Sociétés — le RCS — depuis au moins deux ans à la date de signature du bail.
+Première condition : un local stable et permanent. Un simple emplacement mobile ou provisoire ne suffit pas. [PAUSE 1s] Deuxième condition : un fonds de commerce, artisanal ou industriel, effectivement exploité dans ce local, avec une clientèle propre. Les professions libérales, elles, sont en principe hors statut — sauf si les parties décident volontairement de s'y soumettre. [PAUSE 1s] Troisième condition : le preneur doit être immatriculé — au Registre du Commerce et des Sociétés, le RCS, pour un commerçant, et aujourd'hui au Registre national des entreprises, le RNE, pour un artisan.
 
 [B-ROLL: Extrait d'un extrait Kbis, gros plan sur l'immatriculation au RCS, animation des trois conditions qui s'affichent une par une à l'écran]
 
 **NARRATION :**
 
-Ces deux années d'ancienneté, c'est essentiel. Sans elles, le preneur ne peut pas bénéficier du statut protecteur du bail commercial. [PAUSE 2s] C'est pourquoi on voit souvent des entrepreneurs signer d'abord un bail précaire, puis basculer vers un bail commercial une fois les deux ans écoulés.
+Attention : aucune ancienneté minimale n'est exigée pour signer un bail commercial. En revanche, l'immatriculation est essentielle. Sans elle, le preneur risque de perdre le bénéfice du statut protecteur, et notamment son droit au renouvellement. [PAUSE 2s] C'est pourquoi, comme négociateur, vous vérifierez toujours l'extrait d'immatriculation du preneur et sa concordance avec le local.
 
 ---
 
@@ -82,13 +82,13 @@ Maintenant, faisons le point sur une confusion fréquente. Il existe trois types
 
 **NARRATION :**
 
-Premier régime : le bail commercial classique, encadré par les articles L.145-1 à L.145-60 du Code de commerce. C'est le régime le plus protecteur pour le preneur. Durée minimum de neuf ans. Droit au renouvellement. Indemnité d'éviction. C'est le régime de référence. [PAUSE 2s] Deuxième régime : le bail professionnel, régi par la loi du 6 juillet 1989. Il s'adresse aux professions libérales, aux sociétés, et aux activités qui ne remplissent pas les trois conditions du bail commercial. Durée librement fixée par les parties. Renouvellement négocié. Moins de protection pour le preneur. [PAUSE 2s] Troisième régime : le bail précaire. Dérogatoire au bail commercial. Durée maximum de deux ans non renouvelable. Aucun droit au renouvellement. Aucune indemnité d'éviction. C'est le régime le moins protecteur, utilisé souvent pour des locations saisonnières ou pour accueillir un jeune commerçant en attendant qu'il acquière ses deux ans d'ancienneté.
+Premier régime : le bail commercial classique, encadré par les articles L.145-1 à L.145-60 du Code de commerce. C'est le régime le plus protecteur pour le preneur. Durée minimum de neuf ans. Droit au renouvellement. Indemnité d'éviction. C'est le régime de référence. [PAUSE 2s] Deuxième régime : le bail professionnel, régi par l'article 57 A de la loi du 23 décembre 1986. Il s'adresse principalement aux professions libérales, qui exercent une activité non commerciale. Durée minimale de six ans. Le locataire peut partir à tout moment avec un préavis de six mois. Pas de droit au renouvellement, pas d'indemnité d'éviction. Moins de protection pour le preneur. [PAUSE 2s] Troisième régime : le bail dérogatoire, souvent appelé — à tort — « bail précaire ». Prévu à l'article L.145-5, il permet de déroger au statut pour une durée totale de trois ans maximum, renouvellements compris. Aucun droit au renouvellement. Aucune indemnité d'éviction. Mais attention : si le preneur reste et est laissé en possession plus d'un mois après l'échéance, un nouveau bail soumis au statut prend naissance. C'est le régime le moins protecteur, utilisé souvent pour tester une activité ou un emplacement. Ne le confondez pas avec la convention d'occupation précaire, réservée aux situations justifiées par des circonstances particulières indépendantes de la volonté des parties.
 
 [B-ROLL: Schéma animé montrant les trois régimes avec leurs caractéristiques, plan d'un avocat expliquant des documents à un client, transition visuelle entre les trois types de baux]
 
 **NARRATION :**
 
-Lequel choisir ? En tant que négociateur, vous devez comprendre que ce choix n'est pas neutre. [PAUSE 1s] Si vous représentez un bailleur, vous préférerez peut-être un bail professionnel ou précaire pour garder plus de flexibilité. Si vous représentez un preneur, vous exigerez un bail commercial pour bénéficier de la protection du statut. [PAUSE 2s] Le choix du régime conditionne toute la suite de la relation.
+Lequel choisir ? En tant que négociateur, vous devez comprendre que ce choix n'est pas neutre. [PAUSE 1s] Si vous représentez un bailleur, vous préférerez peut-être, quand la situation s'y prête, un bail dérogatoire pour garder plus de flexibilité. Si vous représentez un preneur, vous exigerez un bail commercial pour bénéficier de la protection du statut. Et gardez en tête que le statut est d'ordre public : on ne l'écarte pas en donnant simplement un autre nom au contrat. [PAUSE 2s] Le choix du régime conditionne toute la suite de la relation.
 
 ---
 
@@ -98,19 +98,19 @@ Lequel choisir ? En tant que négociateur, vous devez comprendre que ce choix n'
 
 **NARRATION :**
 
-Parlons de la durée. Le bail commercial est souvent appelé « bail trois-six-neuf ». Mais que signifient ces chiffres ? [PAUSE 2s] L'article L.145-4 du Code de commerce prévoit que la durée minimale du bail commercial est de neuf ans. [PAUSE 1s] Cependant, les parties peuvent convenir d'une durée plus courte avec un mécanisme de tacite reconduction. C'est ce qu'on appelle le « bail trois-six-neuf ».
+Parlons de la durée. Le bail commercial est souvent appelé « bail trois-six-neuf ». Mais que signifient ces chiffres ? [PAUSE 2s] L'article L.145-4 du Code de commerce prévoit que la durée minimale du bail commercial est de neuf ans. [PAUSE 1s] Les parties ne peuvent pas convenir d'une durée plus courte — sauf à recourir au bail dérogatoire. Mais le preneur dispose, en principe, d'une faculté de sortie tous les trois ans. C'est ce qu'on appelle le « bail trois-six-neuf ».
 
 [TEXTE EN SURIMPRESSION: "LE BAIL 3/6/9 DÉCRYPTÉ"]
 
 **NARRATION :**
 
-Voici comment ça fonctionne. Première période : trois ans. Le bail court pour une durée initiale de trois ans. À l'issue de ces trois ans, si ni le bailleur ni le preneur n'ont donné congé, le bail se reconduit automatiquement pour une seconde période de trois ans. [PAUSE 1s] Deuxième période : trois ans supplémentaires. Même mécanisme à l'issue de cette deuxième période : si personne ne donne congé, le bail se reconduit pour trois ans encore. [PAUSE 1s] Troisième période : trois ans supplémentaires. Au total, nous arrivons bien à neuf ans. À l'issue de cette troisième période, c'est le droit au renouvellement qui s'applique. Le preneur peut alors exiger le renouvellement de son bail pour une nouvelle période de neuf ans.
+Voici comment ça fonctionne. Le bail est conclu pour neuf ans, découpés en trois périodes triennales. [PAUSE 1s] À l'expiration de la première période de trois ans, le preneur peut donner congé, six mois à l'avance, par acte extrajudiciaire ou par lettre recommandée avec avis de réception. S'il ne le fait pas, le bail continue tout simplement. [PAUSE 1s] Même faculté à l'issue de la deuxième période, au bout de six ans. [PAUSE 1s] Le bailleur, lui, n'a pas cette faculté triennale libre : il ne peut mettre fin au bail en fin de période triennale que dans des cas limités prévus par la loi, comme un projet de construction ou de reconstruction de l'immeuble. [PAUSE 1s] Au terme des neuf ans, le bail ne s'arrête pas tout seul : il faut un congé ou une demande de renouvellement. À défaut, il se prolonge tacitement — on parle de tacite prolongation, ce n'est pas un renouvellement automatique pour neuf ans. Et si le renouvellement est demandé et accordé, le nouveau bail est en principe conclu pour neuf ans.
 
-[B-ROLL: Schéma animé avec trois blocs de 3 ans qui se construisent, flèche vers un bloc de 9 ans, gros plan sur un contrat avec les clauses de durée, calendrier avec dates marquées]
+[B-ROLL: Schéma animé d'un bail de 9 ans avec trois échéances triennales marquées, flèche vers la fin du bail (congé, demande de renouvellement ou tacite prolongation), gros plan sur un contrat avec les clauses de durée, calendrier avec dates marquées]
 
 **NARRATION :**
 
-Attention : ce mécanisme est une option. Les parties peuvent aussi signer directement un bail de neuf ans. [PAUSE 1s] Et à l'inverse, elles peuvent signer un bail de trois ans sans tacite reconduction, mais dans ce cas, le preneur conserve son droit au renouvellement. [PAUSE 2s] Comme négociateur, vous devez absolument vérifier ce qui est écrit dans le contrat. Un bail de trois ans sans reconduction tacite n'empêche pas le renouvellement. C'est une nuance essentielle.
+Attention : cette faculté triennale du preneur peut être écartée par le bail dans certains cas seulement — baux de plus de neuf ans, locaux monovalents, locaux à usage exclusif de bureaux ou de stockage. [PAUSE 1s] Et un preneur qui part à la retraite ou est reconnu invalide peut, lui, donner congé à tout moment avec un préavis de six mois. [PAUSE 2s] Comme négociateur, vous devez absolument vérifier ce qui est écrit dans le contrat : durée, clause sur la faculté triennale, date d'échéance. C'est une nuance essentielle.
 
 ---
 
@@ -126,13 +126,13 @@ Le statut du bail commercial accorde au preneur des droits puissants. Comprendre
 
 **NARRATION :**
 
-Premier droit fondamental : le droit au renouvellement. L'article L.145-8 du Code de commerce accorde au preneur le droit de renouveler son bail à l'expiration de la période contractuelle. Ce droit est quasi absolu. Le bailleur ne peut s'y opposer que dans des cas très limitatifs prévus par la loi. [PAUSE 2s] Deuxième droit : l'indemnité d'éviction. Si le bailleur refuse le renouvellement sans motif légitime, ou donne congé pour reprendre le local pour son propre usage, le preneur a droit à une indemnité d'éviction prévue à l'article L.145-14 du Code de commerce. Cette indemnité vise à compenser la perte du fonds de commerce, le déménagement, et le préjudice subi. Elle peut atteindre des sommes très importantes, parfois l'équivalent de plusieurs années de chiffre d'affaires. [PAUSE 2s] Troisième droit : l'indemnité de déplacement. Si le bailleur reprend le local pour habiter ou pour un usage différent, le preneur peut obtenir une indemnité spécifique. [PAUSE 1s] Quatrième droit : le droit de cession. Le preneur peut céder son bail avec le fonds de commerce, sous réserve d'informer le bailleur. Nous détaillerons ce point dans le prochain module. [PAUSE 2s] Cinquième droit : le droit d'effectuer des travaux d'aménagement dans le local, sous réserve de l'accord du bailleur pour les travaux importants.
+Premier droit fondamental : le droit au renouvellement. L'article L.145-8 du Code de commerce accorde le droit au renouvellement au preneur qui est propriétaire du fonds et qui l'a effectivement exploité au cours des trois années précédant l'échéance du bail ou de sa prolongation. Ce droit est très protecteur. Le bailleur peut refuser le renouvellement, mais il doit alors en principe payer une indemnité d'éviction ; il ne peut refuser sans indemnité que dans des cas limités prévus par la loi. [PAUSE 2s] Deuxième droit : l'indemnité d'éviction. Si le bailleur refuse le renouvellement, le preneur a droit, sauf motif grave et légitime ou immeuble insalubre à démolir, à une indemnité d'éviction prévue à l'article L.145-14 du Code de commerce. Cette indemnité est égale au préjudice causé : en principe la valeur marchande du fonds, augmentée notamment des frais de déménagement et de réinstallation. Elle peut atteindre des sommes très importantes. [PAUSE 2s] Troisième droit : le maintien dans les lieux. Tant que l'indemnité d'éviction n'a pas été payée, le preneur ne peut pas être obligé de quitter le local, en application de l'article L.145-28. [PAUSE 1s] Quatrième droit : le droit de cession. Les clauses qui interdisent au preneur de céder son bail à l'acquéreur de son fonds de commerce sont réputées non écrites, selon l'article L.145-16. Le bail peut en revanche prévoir l'agrément ou l'intervention du bailleur à l'acte, et interdire la cession du bail seul. Nous détaillerons ce point dans le prochain module. [PAUSE 2s] Cinquième droit : le droit d'aménager le local pour son activité, dans les limites prévues par le bail — les travaux importants nécessitent en général l'accord du bailleur.
 
 [B-ROLL: Graphique animé avec les 5 droits qui apparaissent successivement, plan d'une balance de la justice, documents juridiques avec articles de loi surlignés]
 
 **NARRATION :**
 
-Ces droits font la force du statut du bail commercial. Ils expliquent pourquoi un fonds de commerce avec un bail commercial vaut intrinsèquement plus cher qu'un fonds avec un bail précaire ou professionnel. [PAUSE 2s] C'est le premier élément à vérifier lors d'une négociation.
+Ces droits font la force du statut du bail commercial. Ils expliquent pourquoi un fonds de commerce avec un bail commercial vaut en principe plus cher qu'un fonds exploité sous bail dérogatoire. [PAUSE 2s] C'est le premier élément à vérifier lors d'une négociation.
 
 ---
 
@@ -142,13 +142,13 @@ Ces droits font la force du statut du bail commercial. Ils expliquent pourquoi u
 
 **NARRATION :**
 
-Cas pratique. Le Bistrot Rivoli, 184 rue de Rivoli, 75001 Paris. [PAUSE 1s] Marie et Thomas tiennent ce restaurant depuis cinq ans. Ils ont un bail commercial trois-six-neuf signé en 2019. Le loyer est de quatre mille cinq cents euros mensuel hors charges. Ils ont investi quarante mille euros en rénovations. Le fonds de commerce est estimé à cent vingt mille euros. [PAUSE 2s] Le bailleur leur annonce qu'il ne renouvellera pas le bail à l'échéance des neuf ans, prévue en 2028. Il veut reprendre le local pour l'intégrer à un projet immobilier. [PAUSE 2s] Question : quels sont les droits de Marie et Thomas ? [PAUSE 2s]
+Cas pratique. Le Bistrot Rivoli, 184 rue de Rivoli, 75001 Paris. [PAUSE 1s] Marie et Thomas tiennent ce restaurant depuis 2019. Ils ont un bail commercial trois-six-neuf signé cette année-là. Le loyer est de quatre mille cinq cents euros mensuel hors charges. Ils ont investi quarante mille euros en rénovations. Le fonds de commerce est estimé à cent vingt mille euros. [PAUSE 2s] Le bailleur leur annonce qu'il ne renouvellera pas le bail à l'échéance des neuf ans, prévue en 2028. Il veut reprendre le local pour l'intégrer à un projet immobilier. [PAUSE 2s] Question : quels sont les droits de Marie et Thomas ? [PAUSE 2s]
 
 [TEXTE EN SURIMPRESSION: "CAS PRATIQUE — LE BISTROT RIVOLI"]
 
 **NARRATION :**
 
-Première réponse : Marie et Thomas bénéficient du droit au renouvellement de leur bail, en application de l'article L.145-8 du Code de commerce. Le bailleur ne peut s'y opposer que s'il justifie d'un motif légitime : mutation de l'immeuble en logements, nécessité de travaux justifiés, faute grave du preneur, ou refus d'un bailleur personne physique souhaitant habiter ou exercer son activité dans le local. [PAUSE 2s] Deuxième réponse : si le bailleur maintient son refus sans motif légitime, Marie et Thomas ont droit à l'indemnité d'éviction de l'article L.145-14. Cette indemnité comprendra la valeur du fonds de commerce, les frais de déménagement, et le préjudice lié à la perte de clientèle. [PAUSE 2s] Troisième réponse : comme le bailleur veut reprendre le local pour un projet immobilier, il devra respecter un préavis minimum de six mois avant l'expiration du bail, et notifier le congé par acte d'huissier ou lettre recommandée avec accusé de réception. [PAUSE 2s] Dans ce cas, l'évaluation du fonds de commerce par un expert est indispensable pour déterminer l'indemnité d'éviction. Marie et Thomas doivent consulter un avocat spécialisé dès leur réception du congé.
+Première réponse : Marie et Thomas bénéficient du droit au renouvellement de leur bail, en application de l'article L.145-8 du Code de commerce. Le bailleur peut refuser ce renouvellement pour mener son projet immobilier, mais il devra alors payer une indemnité d'éviction. Il ne pourrait refuser sans indemnité qu'en invoquant un motif grave et légitime à l'encontre du preneur, ou un immeuble insalubre ou en péril devant être démoli — ce qui n'est pas le cas ici. [PAUSE 2s] Deuxième réponse : Marie et Thomas ont donc droit à l'indemnité d'éviction de l'article L.145-14. Cette indemnité comprendra en principe la valeur marchande du fonds de commerce, les frais de déménagement et de réinstallation, les frais et droits de mutation pour un fonds de même valeur, et le cas échéant le trouble commercial. Et tant qu'elle n'est pas payée, ils peuvent rester dans les lieux. [PAUSE 2s] Troisième réponse : le bailleur devra délivrer son congé au moins six mois avant l'expiration du bail, par acte extrajudiciaire — c'est-à-dire par commissaire de justice, l'ancien huissier. Ce congé doit être motivé et rappeler que le preneur dispose de deux ans pour le contester ou demander son indemnité. [PAUSE 2s] Dans ce cas, l'évaluation du fonds de commerce par un expert est indispensable pour déterminer l'indemnité d'éviction. Marie et Thomas doivent consulter un avocat spécialisé dès leur réception du congé.
 
 [B-ROLL: Plan de Marie et Thomas en réunion avec leur avocat, documents qui circulent, calculatrice, façade du restaurant avec le panneau « Bistrot Rivoli », plan de la rue de Rivoli avec vue sur le Louvre en arrière-plan]
 
@@ -160,7 +160,7 @@ Première réponse : Marie et Thomas bénéficient du droit au renouvellement de
 
 **NARRATION :**
 
-Le bail commercial n'est pas qu'une formalité administrative. C'est le socle juridique sur lequel repose toute activité commerciale en France. [PAUSE 2s] Vous avez vu aujourd'hui les trois conditions qui définissent le bail commercial. Les distinctions entre bail commercial, professionnel et précaire. La structure en trois-six-neuf et ses mécanismes de reconduction. Et les droits fondamentaux qui protègent le preneur. [PAUSE 2s] En tant que négociateur, votre rôle est de vérifier, dès les premières minutes d'une négociation, le régime de bail appliqué au local. Car ce régime détermine la valeur du fonds, la sécurité du preneur, et l'équilibre de la relation entre les parties. [PAUSE 2s] Dans le prochain module, nous verrons comment céder un fonds de commerce et quel est le rôle du bailleur dans cette procédure. Car la cession, c'est le moment où tout peut basculer… ou tout peut réussir.
+Le bail commercial n'est pas qu'une formalité administrative. C'est le socle juridique sur lequel repose toute activité commerciale en France. [PAUSE 2s] Vous avez vu aujourd'hui les trois conditions qui définissent le bail commercial. Les distinctions entre bail commercial, professionnel et dérogatoire. La durée de neuf ans, la faculté de sortie triennale du preneur et la tacite prolongation. Et les droits fondamentaux qui protègent le preneur. [PAUSE 2s] En tant que négociateur, votre rôle est de vérifier, dès les premières minutes d'une négociation, le régime de bail appliqué au local. Car ce régime détermine la valeur du fonds, la sécurité du preneur, et l'équilibre de la relation entre les parties. [PAUSE 2s] Dans le prochain module, nous verrons comment céder un fonds de commerce et quel est le rôle du bailleur dans cette procédure. Car la cession, c'est le moment où tout peut basculer… ou tout peut réussir.
 
 [TITRE DE FIN EN SURIMPRESSION: "MODULE SUIVANT : CESSION DE FONDS DE COMMERCE" avec musique de conclusion]
 
@@ -172,15 +172,18 @@ Le bail commercial n'est pas qu'une formalité administrative. C'est le socle ju
 
 | Article | Contenu |
 |---------|---------|
-| Code de commerce, art. L.121-1 | Définition de l'activité commerciale |
-| Code de commerce, art. L.145-1 | Définition du bail commercial |
-| Code de commerce, art. L.145-4 | Durée du bail commercial |
+| Code de commerce, art. L.145-1 | Champ d'application du statut des baux commerciaux |
+| Code de commerce, art. L.145-4 | Durée minimale de 9 ans et faculté de résiliation triennale du preneur |
+| Code de commerce, art. L.145-5 | Bail dérogatoire (3 ans maximum) |
 | Code de commerce, art. L.145-8 | Droit au renouvellement |
+| Code de commerce, art. L.145-9 | Congé et tacite prolongation |
 | Code de commerce, art. L.145-14 | Indemnité d'éviction |
+| Code de commerce, art. L.145-16 | Cession du bail avec le fonds |
+| Code de commerce, art. L.145-17 | Refus de renouvellement sans indemnité |
+| Code de commerce, art. L.145-28 | Maintien dans les lieux |
 | Code de commerce, art. L.145-1 à L.145-60 | Statut du bail commercial (ensemble) |
-| Loi n° 48-977 du 16 juillet 1948 | Droit au renouvellement du bail commercial |
-| Décret n° 53-960 du 30 septembre 1953 | Mise en forme du statut des baux commerciaux |
-| Loi n° 89-462 du 6 juillet 1989 | Baux professionnels |
+| Décret n° 53-960 du 30 septembre 1953 | Texte d'origine du statut des baux commerciaux (codifié dans le Code de commerce en 2000) |
+| Loi n° 86-1290 du 23 décembre 1986, art. 57 A | Bail professionnel |
 
 ---
 
@@ -206,7 +209,7 @@ Le bail commercial n'est pas qu'une formalité administrative. C'est le socle ju
 7. Plans architecturaux et façades haussmanniennes
 
 **Éléments graphiques à créer :**
-- Schéma du bail 3/6/9 (3 blocs + bloc final)
+- Schéma du bail 3/6/9 (bail de 9 ans avec échéances triennales + fin du bail)
 - Tableau comparatif des 3 régimes de baux
 - Liste des 5 droits du preneur
 - Carte localisant le cas pratique (rue de Rivoli, Paris 1er)
