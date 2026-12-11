@@ -769,7 +769,7 @@ export const COURSE: CourseModule[] = [
     summary:
       "Baux commerciaux, cession de fonds, renouvellement, indemnité d'éviction, murs de boutique et fiscalité.",
     description:
-      "Maîtrisez l'immobilier commercial de bout en bout : statut des baux commerciaux (art. L.145-1 et s. du Code de commerce), rédaction et négociation du bail, cession de fonds de commerce (art. L.141-1, opposition des créanciers), renouvellement, congé et indemnité d'éviction, et investissement en murs de boutique avec sa fiscalité. Une formation autonome de 7h pour conseiller commerçants, bailleurs et investisseurs en toute sécurité juridique.",
+      "Maîtrisez l'immobilier commercial de bout en bout : statut des baux commerciaux (art. L.145-1 et s. du Code de commerce), rédaction et négociation du bail, cession de fonds de commerce (publicité et opposition des créanciers, art. L.141-12 et s.), renouvellement, congé et indemnité d'éviction, et investissement en murs de boutique avec sa fiscalité. Une formation autonome de 7h pour conseiller commerçants, bailleurs et investisseurs en toute sécurité juridique.",
     lessons: [
       {
         slug: "bail-commercial",
@@ -781,8 +781,8 @@ export const COURSE: CourseModule[] = [
         difficulty: "intermediaire",
         objectives: [
           "Qualifier un bail commercial : les conditions cumulatives de l'art. L.145-1",
-          "Maîtriser le mécanisme 3/6/9 : durée, congés triennaux, renouvellement tacite",
-          "Distinguer bail commercial, bail professionnel et bail précaire (L.145-5)",
+          "Maîtriser le mécanisme 3/6/9 : durée, congés triennaux, tacite prolongation",
+          "Distinguer bail commercial, bail professionnel et bail dérogatoire (L.145-5)",
           "Identifier les clauses essentielles et les clauses à risque d'un bail",
           "Comprendre fixation, révision et réévaluation du loyer commercial",
         ],
@@ -796,10 +796,10 @@ export const COURSE: CourseModule[] = [
         duration: 105,
         difficulty: "intermediaire",
         objectives: [
-          "Définir le fonds de commerce : éléments corporels et incorporels (L.141-1)",
-          "Dérouler la procédure de cession : information du bailleur, agrément, publicité",
+          "Définir le fonds de commerce : éléments corporels et incorporels (L.142-2, pas de définition légale)",
+          "Dérouler la procédure de cession : clauses du bail (agrément, intervention), information des salariés, publicité",
           "Sécuriser le délai d'opposition des créanciers et le séquestre du prix",
-          "Évaluer un fonds : multiples de CA, clientèle, droit au bail",
+          "Évaluer un fonds : barèmes (% du CA), rentabilité (EBE), clientèle, droit au bail",
           "Accompagner cédant et repreneur jusqu'à l'acte de cession",
         ],
       },
@@ -816,7 +816,7 @@ export const COURSE: CourseModule[] = [
           "Rédiger et qualifier un congé : avec offre, sans offre, délais de 6 mois",
           "Calculer une indemnité d'éviction : valeur du fonds, transfert, réinstallation",
           "Connaître les recours du preneur et les délais pour agir",
-          "Identifier les causes légitimes et sérieuses de refus de renouvellement",
+          "Identifier les motifs graves et légitimes de refus de renouvellement sans indemnité (L.145-17)",
         ],
       },
       {

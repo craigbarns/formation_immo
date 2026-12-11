@@ -1479,7 +1479,7 @@ const RAW_MODULE_EXAMS: ModuleExam[] = [
         ],
         correctIndex: 0,
         explanation:
-          "Le fonds de commerce est un ensemble de biens mobiliers : clientèle (élément essentiel), nom commercial, enseigne, droit au bail, matériel, marchandises (art. L.141-5 du Code de commerce). Les murs sont un immeuble : ils se vendent séparément, souvent à un autre acquéreur.",
+          "Le fonds de commerce n'a pas de définition légale : c'est un ensemble de biens mobiliers affectés à l'exploitation — clientèle (élément essentiel), nom commercial, enseigne, droit au bail, matériel, marchandises. L'article L.142-2 du Code de commerce énumère les éléments pouvant être nantis. Les murs sont un immeuble : ils se vendent séparément, souvent à un autre acquéreur.",
       },
       {
         id: "mf5",
@@ -1519,7 +1519,7 @@ const RAW_MODULE_EXAMS: ModuleExam[] = [
         ],
         correctIndex: 0,
         explanation:
-          "Article L.145-14 du Code de commerce : le bailleur peut refuser le renouvellement, mais il doit alors payer une indemnité d'éviction égale au préjudice causé. Il n'en est dispensé qu'en cas de motif grave et légitime, ou dans les cas prévus par la loi (immeuble insalubre, reconstruction…).",
+          "Article L.145-14 du Code de commerce : le bailleur peut refuser le renouvellement, mais il doit alors payer une indemnité d'éviction égale au préjudice causé. Il n'en est dispensé qu'en cas de motif grave et légitime, ou dans les cas prévus par la loi, comme l'immeuble insalubre ou en état de péril à démolir (art. L.145-17).",
       },
       {
         id: "mf8",
@@ -1532,7 +1532,7 @@ const RAW_MODULE_EXAMS: ModuleExam[] = [
         ],
         correctIndex: 0,
         explanation:
-          "Article L.145-14 : l'indemnité comprend notamment la valeur marchande du fonds, augmentée des frais normaux de déménagement et de réinstallation et des frais et droits de mutation d'un fonds de même valeur. Si le fonds peut être transféré sans perte de clientèle, elle se limite à la valeur du droit au bail.",
+          "Article L.145-14 : l'indemnité comprend notamment la valeur marchande du fonds, augmentée des frais normaux de déménagement et de réinstallation et des frais et droits de mutation d'un fonds de même valeur. Si le fonds peut être transféré sans perte de clientèle, elle est calculée sur la valeur du droit au bail (plus les frais de déménagement et de réinstallation).",
       },
       {
         id: "mf9",
