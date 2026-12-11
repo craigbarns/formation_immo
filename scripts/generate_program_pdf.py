@@ -1,15 +1,34 @@
 #!/usr/bin/env python3
 """Convertit le programme global en PDF avec une mise en page premium."""
 
+import sys
 import markdown
 from weasyprint import HTML, CSS
 from pathlib import Path
 
 ROOT = Path("/home/user/formation_immo")
-SRC = ROOT / "PROGRAMME_GLOBAL_CERTIFICATION.md"
-DST = ROOT / "PROGRAMME_GLOBAL_CERTIFICATION.pdf"
+SRC = ROOT / (sys.argv[1] if len(sys.argv) > 1 else "PROGRAMME_GLOBAL_CERTIFICATION.md")
+DST = SRC.with_suffix(".pdf")
+HEADER = sys.argv[2] if len(sys.argv) > 2 else "Formation 42h"
+FOOTER = sys.argv[3] if len(sys.argv) > 3 else "Programme Global de Formation — Agent Immobilier Certifié"
 
 md_text = SRC.read_text(encoding="utf-8")
+import re as _re
+
+
+def fix_lists(text: str) -> str:
+    """Python-Markdown exige une ligne vide avant une liste : on l'ajoute
+    quand une liste suit directement un paragraphe (ex. « **Objectifs :** »)."""
+    out = []
+    for line in text.splitlines():
+        is_item = bool(_re.match(r"^\s*(?:[-*+]|\d+\.)\s", line))
+        if is_item and out and out[-1].strip() and not _re.match(r"^\s*(?:[-*+]|\d+\.)\s", out[-1]) and not out[-1].lstrip().startswith("|"):
+            out.append("")
+        out.append(line)
+    return "\n".join(out)
+
+
+md_text = fix_lists(md_text)
 html_body = markdown.markdown(md_text, extensions=["tables", "fenced_code", "toc"])
 
 css = """
@@ -17,13 +36,13 @@ css = """
     size: A4;
     margin: 2cm 1.8cm 2.2cm 1.8cm;
     @bottom-center {
-        content: "Programme Global de Formation — Agent Immobilier Certifié — Page " counter(page) " / " counter(pages);
+        content: "__FOOTER__ — Page " counter(page) " / " counter(pages);
         font-family: 'Helvetica', sans-serif;
         font-size: 8pt;
         color: #1a3a5c;
     }
     @top-right {
-        content: "Formation 42h";
+        content: "__HEADER__";
         font-family: 'Helvetica', sans-serif;
         font-size: 8pt;
         color: #d4af37;
@@ -134,6 +153,7 @@ html_full = f"""<!DOCTYPE html>
 </html>
 """
 
+css = css.replace("__HEADER__", HEADER).replace("__FOOTER__", FOOTER)
 HTML(string=html_full).write_pdf(str(DST), stylesheets=[CSS(string=css)])
 print(f"PDF généré : {DST}")
 print(f"Taille : {DST.stat().st_size // 1024} Ko")
